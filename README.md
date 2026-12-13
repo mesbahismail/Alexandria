@@ -10,6 +10,8 @@
 > **Enjoying this freebie?** [Support us with a donation on PayPal](https://paypal.me/mesbahlab). Your tip keeps designs free for everyone.
 <!-- /mesbah-lab-credit -->
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmesbahismail%2FAlexandria)
+
 A senior architect portfolio template with monochrome architectural photography, an editorial charcoal and gold identity, staggered project cards, and full-screen About panels. Built with Next.js 15, React 19, MUI Joy, and Framer Motion.
 
 ## Run
